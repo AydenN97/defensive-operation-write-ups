@@ -192,7 +192,7 @@ While parsing the SAM Registry hive of the compromised host, I came across a use
 <img width="951" height="317" alt="image" src="https://github.com/user-attachments/assets/3f4aa229-2254-4288-984a-93b0b0cc5236" />
 
 
-# Executive Summary
+# Conclusion 
 
 TSS conducted a digital forensic investigation of a compromised Windows 11 workstation belonging to Vantara Financial Group following the detection of anomalous activity against a finance-department file server and large outbound network traffic. The investigation focused on identifying the likely initial access vector, determining how the attacker maintained access, assessing potential lateral movement, identifying unauthorized activity, and determining whether sensitive data was accessed or staged.
 
